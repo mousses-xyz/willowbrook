@@ -4,35 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#1b2117" />
-    <title>Willowbrook — a little valley village</title>
-    <script type="module" crossorigin src="./assets/index-Fe6Nst1B.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-iEh_EK8m.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DIXbwy62.css">
+    <title>Willowbrook — a cozy village storybook</title>
+    <script type="module" crossorigin src="./assets/index-C1kV_JS4.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-QA1oinEX.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BCeSYZh3.css">
   </head>
   <body>
     <div id="app"></div>
 
     <div id="hud">
       <header class="brand">
-        <div class="brand-kicker">A little valley village</div>
+        <div class="brand-kicker">A village storybook</div>
         <h1>Willowbrook</h1>
         <div class="clock-row">
           <span id="phase">Afternoon</span>
           <span class="dot" aria-hidden="true"></span>
           <span id="clock">15:07</span>
         </div>
+        <div id="festival-row" class="festival-row">
+          <span class="festival-dot" aria-hidden="true"></span>
+          <span id="festival" aria-live="polite">Harvest Festival · 0% ready</span>
+        </div>
+        <div class="festival-track" aria-hidden="true"><span id="festival-fill"></span></div>
       </header>
 
       <div id="hint" class="hint">
-        Walk near a building, then press <kbd>E</kbd> to inspect it.
+        Knock on a door with <kbd>E</kbd> · click a villager to talk · <kbd>P</kbd> for photo mode
       </div>
 
       <footer class="controls">
         <span class="control"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move</span>
         <span class="control"><kbd>click</kbd> walk</span>
         <span class="control"><kbd>shift</kbd> run</span>
-        <span class="control"><kbd>E</kbd> inspect</span>
-        <span class="control"><kbd>esc</kbd> close</span>
+        <span class="control"><kbd>E</kbd> knock</span>
+        <span class="control"><kbd>P</kbd> photo</span>
       </footer>
     </div>
 
